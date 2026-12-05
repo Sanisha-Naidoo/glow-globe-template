@@ -3,7 +3,6 @@ import globalhourLogo from '../assets/logos/globalhour.png';
 import trusteeLogo from '../assets/logos/trustee.png';
 import prelovedLogo from '../assets/logos/preloved.png';
 import familytreeLogo from '../assets/logos/familytree.png';
-import spilltheTeeLogo from '../assets/logos/spillthetee.png';
 import rememberingLogo from '../assets/logos/remembering.jpeg';
 
 const BrandShowcase = () => {
@@ -14,7 +13,6 @@ const BrandShowcase = () => {
     { src: trusteeLogo, name: 'Trustee App', url: 'https://trustee.lovable.app', isLive: true },
     { src: prelovedLogo, name: 'PreLoved', url: 'https://preloved-shoes.lovable.app', isLive: true },
     { src: familytreeLogo, name: 'Family Tree', url: 'https://familytreewiki.lovable.app', isLive: true },
-    { src: spilltheTeeLogo, name: 'Spill the Tee', url: null, isLive: false },
     { src: rememberingLogo, name: 'Remembering', url: 'https://remembering.lovable.app/', isLive: false },
   ];
 

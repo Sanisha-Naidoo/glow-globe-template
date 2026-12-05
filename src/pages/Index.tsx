@@ -3,7 +3,6 @@ import Navigation from '../components/Navigation';
 import HeroSection from '../components/HeroSection';
 import BuildingInPublicSection from '../components/BuildingInPublicSection';
 import PastProjectsSection from '../components/PastProjectsSection';
-import ComingSoonSection from '../components/ComingSoonSection';
 import BrandShowcase from '../components/BrandShowcase';
 import ContactSection from '../components/ContactSection';
 import ParticleAnimation from '../components/ParticleAnimation';
@@ -26,7 +25,6 @@ const Index = () => {
         
         <BuildingInPublicSection />
         <PastProjectsSection />
-        <ComingSoonSection />
         <BrandShowcase />
         <ContactSection />
       </div>
